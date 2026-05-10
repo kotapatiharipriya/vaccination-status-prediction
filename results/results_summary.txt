@@ -1,0 +1,21 @@
+
+VACCINATION STATUS PREDICTION - RESULTS SUMMARY
+=================================================
+
+Dataset: 2907 samples after cleaning
+Features: ['age', 'sex', 'education', 'income_level', 'health_insurance', 'chronic_condition', 'health_worker', 'opinion_effectiveness', 'opinion_risk', 'doctor_recommendation']
+Classifiers: Decision Tree, AdaBoost, Gradient Boosting, Random Forest
+Overfitting Threshold: 5%
+
+COMPARISON TABLE:
+-----------------
+       Classifier  Train Accuracy (%)  Test Accuracy (%)  Difference (%) Overfit?
+    Decision Tree           99.913978          54.982818       44.931161   Yes ⚠️
+         AdaBoost           65.290323          65.120275        0.170048     No ✅
+Gradient Boosting           69.849462          64.604811        5.244651   Yes ⚠️
+    Random Forest           99.913978          59.793814       40.120164   Yes ⚠️
+
+EVALUATION CRITERION:
+---------------------
+- If Train-Test difference <= 5%: Good generalization ✅
+- If Train-Test difference >  5%: Potential overfitting ⚠️
